@@ -1,0 +1,55 @@
+/* Result Card Styling */
+.result-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 20px;
+    align-items: center;
+    border-top-width: 2px;
+    border-top-color: rgba(244, 192, 37, 0.5);
+}
+
+/* Central Runic Arena */
+.dice-arena-container {
+    width: 300px;
+    height: 300px;
+    border-radius: 150px;
+    border-width: 2px;
+    border-color: rgba(244, 192, 37, 0.3);
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modifier Badges */
+.modifier-badge {
+    height: 40px;
+    padding: 0 15px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 14px;
+    margin-right: 10px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.modifier-active {
+    background-color: rgba(244, 192, 37, 0.2);
+    border-width: 1px;
+    border-color: #f4c025;
+    color: #f4c025;
+}
+
+/* Big Gold Roll Button */
+.btn-big-roll {
+    background-color: #f4c025;
+    color: #221e10;
+    height: 70px;
+    width: 100%;
+    border-radius: 15px;
+    font-size: 24px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+}

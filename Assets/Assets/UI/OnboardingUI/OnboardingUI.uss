@@ -1,0 +1,50 @@
+/* Full screen dark overlay */
+.onboarding-root {
+    flex-grow: 1;
+    background-color: rgba(18, 11, 24, 0.95);
+    padding: 40px 25px;
+    justify-content: space-between;
+}
+
+/* Tutorial Card */
+.tutorial-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-width: 1px;
+    border-color: rgba(244, 192, 37, 0.3);
+    border-radius: 24px;
+    padding: 30px;
+    align-items: center;
+}
+
+/* Icon Container */
+.step-icon-bg {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    background-color: rgba(102, 15, 189, 0.2);
+    border-width: 1px;
+    border-color: #660fbd;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+/* Step Indicators (Dots) */
+.dot-container {
+    flex-direction: row;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 0 5px;
+}
+
+.dot-active {
+    background-color: #f4c025;
+    width: 25px;
+}

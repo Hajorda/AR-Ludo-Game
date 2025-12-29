@@ -1,0 +1,55 @@
+/* Container that fills the screen but darkens the background */
+.duel-overlay {
+    flex-grow: 1;
+    background-color: rgba(0, 0, 0, 0.85);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Side-by-side portraits */
+.portrait-container {
+    flex-direction: row;
+    height: 400px;
+    width: 100%;
+    justify-content: center;
+}
+
+.portrait-card {
+    flex-grow: 1;
+    border-width: 2px;
+    border-color: rgba(244, 192, 37, 0.4);
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #1a0b2e;
+}
+
+/* VS Badge Styling */
+.vs-badge {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    background-color: #f4c025;
+    border-radius: 35px;
+    border-width: 4px;
+    border-color: #3e2c08;
+    align-items: center;
+    justify-content: center;
+    top: 165px; /* Centered relative to 400px height */
+    z-index: 10;
+}
+
+.vs-text {
+    color: #3e2c08;
+    -unity-font-style: bold-italic;
+    font-size: 24px;
+}
+
+/* Stat Box */
+.stat-box {
+    background-color: rgba(26, 11, 46, 0.6);
+    border-radius: 10px;
+    padding: 10px;
+    width: 45%;
+    align-items: center;
+}

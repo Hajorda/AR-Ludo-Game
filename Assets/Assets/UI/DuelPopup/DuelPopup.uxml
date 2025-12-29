@@ -1,0 +1,30 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Assets/UI/DuelPopup/DuelPopup.uss?fileID=7433441132597879392&amp;guid=97dc5ee974f8e5340b9b99a1e78accde&amp;type=3#DuelPopup" />
+    <ui:VisualElement class="duel-overlay">
+        <ui:Label text="DUEL IMMINENT" style="font-size: 40px; color: rgb(244, 192, 37); -unity-font-style: bold; margin-bottom: 30px;" />
+        <ui:VisualElement class="portrait-container">
+            <ui:VisualElement name="PlayerCard" class="portrait-card" style="margin-right: -10px;">
+                <ui:VisualElement name="PlayerImg" style="flex-grow: 1; background-image: url(&apos;project://database/Assets/Textures/Knight.png&apos;);" />
+                <ui:Label text="Sir Gareth" style="padding: 10px; color: white; background-color: rgba(0, 0, 0, 0.6);" />
+            </ui:VisualElement>
+            <ui:VisualElement class="vs-badge">
+                <ui:Label text="VS" class="vs-text" />
+            </ui:VisualElement>
+            <ui:VisualElement name="OpponentCard" class="portrait-card" style="margin-left: -10px;">
+                <ui:VisualElement name="OpponentImg" style="flex-grow: 1; background-image: url(&apos;project://database/Assets/Textures/Wizard.png&apos;);" />
+                <ui:Label text="Archmage Elara" style="padding: 10px; color: white; background-color: rgba(0, 0, 0, 0.6); -unity-text-align: middle-right;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-direction: row; justify-content: space-between; width: 100%; margin-top: 20px;">
+            <ui:VisualElement class="stat-box">
+                <ui:Label text="WIN RATE" style="font-size: 10px; color: rgb(244, 192, 37);" />
+                <ui:Label text="65%" style="color: white; font-size: 20px;" />
+            </ui:VisualElement>
+            <ui:VisualElement class="stat-box">
+                <ui:Label text="WIN RATE" style="font-size: 10px; color: rgb(244, 192, 37);" />
+                <ui:Label text="72%" style="color: white; font-size: 20px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Button name="EnterArenaBtn" text="ENTER ARENA" style="width: 100%; height: 60px; background-color: rgb(244, 192, 37); color: black; -unity-font-style: bold; border-radius: 10px; margin-top: 40px;" />
+    </ui:VisualElement>
+</ui:UXML>

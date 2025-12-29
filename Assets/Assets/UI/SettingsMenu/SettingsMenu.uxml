@@ -1,0 +1,25 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Assets/UI/SettingsMenu/SettingsMenu.uss?fileID=7433441132597879392&amp;guid=4c5909c10edabba41926372c01386ce7&amp;type=3#SettingsMenu" />
+    <ui:VisualElement style="flex-grow: 1; background-color: rgb(26, 11, 46); padding: 20px;">
+        <ui:VisualElement style="flex-direction: row; align-items: center; margin-bottom: 20px;">
+            <ui:Button name="BackBtn" text="←" style="background-color: rgba(0, 0, 0, 0); color: rgb(244, 192, 37); font-size: 24px; border-width: 0;" />
+            <ui:Label text="SETTINGS" style="flex-grow: 1; -unity-text-align: middle-center; color: white; font-size: 24px; -unity-font-style: bold;" />
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-direction: row; background-color: rgba(0, 0, 0, 0.3); border-radius: 25px; padding: 5px;">
+            <ui:Button name="AudioTab" text="Audio" class="tab-button tab-active" />
+            <ui:Button name="ARTab" text="AR &amp; Cam" class="tab-button" />
+            <ui:Button name="GameTab" text="Gameplay" class="tab-button" />
+        </ui:VisualElement>
+        <ui:VisualElement name="AudioContent" style="margin-top: 30px;">
+            <ui:Label text="SOUNDSCAPE" style="color: rgb(244, 192, 37); margin-bottom: 10px;" />
+            <ui:Slider label="Master Volume" value="75" high-value="100" />
+            <ui:Slider label="Music" value="100" high-value="100" />
+            <ui:Slider label="SFX" value="60" high-value="100" />
+        </ui:VisualElement>
+        <ui:VisualElement name="ARContent" style="margin-top: 30px; display: none;">
+            <ui:Button text="CALIBRATE HORIZON" class="btn-calibrate" />
+            <ui:Toggle label="Object Occlusion" value="true" style="margin-top: 20px; color: white;" />
+            <ui:Toggle label="Low Light Mode" style="color: white;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

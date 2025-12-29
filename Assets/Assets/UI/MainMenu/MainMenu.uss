@@ -1,0 +1,57 @@
+/* Main Container */
+.root-container {
+    flex-grow: 1;
+    background-color: #0f0518;
+    justify-content: space-between;
+    padding: 40px 20px;
+}
+
+/* Glass Panel Style */
+.glass-panel {
+    background-color: rgba(20, 10, 30, 0.6);
+    border-width: 1px;
+    border-color: rgba(244, 192, 37, 0.3);
+    border-radius: 12px;
+    padding: 10px;
+}
+
+/* Title Styling */
+.game-title {
+    font-size: 60px;
+    color: #f4c025;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-bottom: 5px;
+}
+
+/* Primary Button (Start Adventure) */
+.btn-primary {
+    background-color: #f4c025;
+    color: #000;
+    border-radius: 8px;
+    height: 60px;
+    font-size: 20px;
+    -unity-font-style: bold;
+    transition-duration: 0.2s;
+}
+
+.btn-primary:hover {
+    scale: 1.05;
+    background-color: #ffdb70;
+}
+
+/* Secondary Buttons */
+.btn-secondary {
+    background-color: rgba(20, 10, 30, 0.6);
+    color: #e2d5b5;
+    border-width: 1px;
+    border-color: rgba(244, 192, 37, 0.3);
+    border-radius: 8px;
+    height: 50px;
+    margin-top: 10px;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(244, 192, 37, 0.1);
+    border-color: #f4c025;
+}

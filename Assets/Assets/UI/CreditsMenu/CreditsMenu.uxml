@@ -1,0 +1,31 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Assets/UI/SettingsMenu/SettingsMenu.uss?fileID=7433441132597879392&amp;guid=4c5909c10edabba41926372c01386ce7&amp;type=3#SettingsMenu" />
+    <ui:VisualElement style="flex-grow: 1; background-color: rgb(18, 11, 24); padding: 20px;">
+        <ui:VisualElement style="flex-direction: row; justify-content: space-between; margin-bottom: 20px;">
+            <ui:Button name="BackBtn" text="←" style="background-color: rgba(0, 0, 0, 0); color: rgb(244, 192, 37); font-size: 20px;" />
+            <ui:Label text="THE MAKERS" style="color: white; font-size: 24px; -unity-font-style: bold;" />
+            <ui:VisualElement style="width: 30px;" />
+        </ui:VisualElement>
+        <ui:ScrollView class="glass-panel" style="border-radius: 20px; padding: 20px;">
+            <ui:Label text="Grand Architects" class="role-text" style="text-transform: uppercase; letter-spacing: 5px;" />
+            <ui:VisualElement class="ornate-divider" />
+            <ui:VisualElement>
+                <ui:Label text="Ali Bolat" class="name-text" />
+                <ui:Label text="Ahmet Engin Büyükdığan" class="name-text" />
+                <ui:Label text="Miray Aday" class="name-text" />
+            </ui:VisualElement>
+            <ui:VisualElement class="ornate-divider" />
+            <ui:Label text="The Tech Guild" class="role-text" />
+            <ui:VisualElement class="tech-row">
+                <ui:Label text="AR Systems" style="color: rgba(255, 255, 255, 0.6);" />
+                <ui:Label text="Unity 6.x" style="color: white;" />
+            </ui:VisualElement>
+            <ui:VisualElement class="tech-row">
+                <ui:Label text="AI Logic" style="color: rgba(255, 255, 255, 0.6);" />
+                <ui:Label text="Gemini API" style="color: white;" />
+            </ui:VisualElement>
+            <ui:Label text="Special Thanks" class="role-text" style="margin-top: 30px;" />
+            <ui:Label text="To TED University for the Garden arena." style="color: white; -unity-text-align: middle-center; font-size: 12px; white-space: normal;" />
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

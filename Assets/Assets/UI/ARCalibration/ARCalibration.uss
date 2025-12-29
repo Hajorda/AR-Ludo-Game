@@ -1,0 +1,43 @@
+/* Viewfinder Reticle */
+.viewfinder-reticle {
+    width: 250px;
+    height: 250px;
+    border-radius: 125px;
+    border-width: 2px;
+    border-color: rgba(244, 192, 37, 0.4);
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(244, 192, 37, 0.05);
+}
+
+/* Status Tag (The "Surface Detection Active" pill) */
+.status-pill {
+    background-color: rgba(26, 11, 46, 0.7);
+    border-radius: 20px;
+    padding: 8px 15px;
+    border-width: 1px;
+    border-color: #4aa3f0;
+    flex-direction: row;
+    align-items: center;
+}
+
+/* Progress Bar Tracking the AR Plane detection */
+.calibration-bar-bg {
+    background-color: #2d1b4e;
+    height: 12px;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.calibration-bar-fill {
+    background-color: #f4c025;
+    height: 100%;
+    width: 45%; /* Dynamically changed via C# */
+}
+
+/* Radar Pulse Animation Class */
+.radar-icon {
+    color: #f4c025;
+    font-size: 40px;
+}

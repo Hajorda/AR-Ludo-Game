@@ -1,0 +1,41 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xsi:http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="TurnUI.uss" />
+    <ui:VisualElement style="flex-grow: 1; background-color: rgba(0,0,0,0); padding: 10px;">
+        
+        <ui:VisualElement style="flex-direction: row; justify-content: center; align-items: center; margin-top: 40px;">
+            
+            <ui:VisualElement name="EnemyAvatar" style="width: 50px; height: 50px; border-radius: 25px; border-color: #ef4444; border-width: 2px; background-image: url('project://database/Assets/Textures/EnemyKnight.png');" />
+
+            <ui:VisualElement style="align-items: center; margin: 0 20px;">
+                <ui:VisualElement class="timer-pill">
+                    <ui:Label text="00:15" style="color: white; font-size: 10px; -unity-font-style: bold;" />
+                </ui:VisualElement>
+                
+                <ui:VisualElement class="turn-banner">
+                    <ui:Label text="YOUR TURN" style="color: #fbbf24; font-size: 20px; -unity-font-style: bold; letter-spacing: 3px;" />
+                    <ui:Label text="PHASE: ATTACK" style="color: white; font-size: 8px; opacity: 0.7;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="PlayerAvatar" style="width: 60px; height: 60px; border-radius: 30px; border-color: #fbbf24; border-width: 2px; background-image: url('project://database/Assets/Textures/ElfMage.png');" />
+
+        </ui:VisualElement>
+
+        <ui:VisualElement style="align-items: center; margin-top: 15px;">
+            <ui:VisualElement style="flex-direction: row; margin-bottom: 10px;">
+                <ui:VisualElement class="ap-gem gem-active" />
+                <ui:VisualElement class="ap-gem gem-active" />
+                <ui:VisualElement class="ap-gem gem-active" />
+                <ui:VisualElement class="ap-gem gem-inactive" />
+            </ui:VisualElement>
+
+            <ui:VisualElement style="width: 250px;">
+                <ui:VisualElement class="mana-bar-bg">
+                    <ui:VisualElement name="ManaFill" class="mana-fill" />
+                </ui:VisualElement>
+                <ui:Label text="MANA: 75/100" style="color: #60a5fa; font-size: 8px; -unity-text-align: middle-right;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="ARCalibration.uss" />
+    <ui:VisualElement style="flex-grow: 1; background-color: rgba(0,0,0,0); padding: 20px;">
+        <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 20px;">
+            <ui:Button name="BackBtn" text="←" style="width: 45px; height: 45px; border-radius: 22px; color: white; background-color: rgba(0,0,0,0.4);" />
+            <ui:Label text="CALIBRATION MODULE" style="color: #f4c025; font-size: 10px; -unity-font-style: bold;" />
+            <ui:Button name="SkipBtn" text="Skip" style="background-color: rgba(0,0,0,0); color: #f4c025; border-width: 0;" />
+        </ui:VisualElement>
+
+        <ui:VisualElement style="flex-grow: 1; align-items: center; justify-content: center;">
+            <ui:VisualElement class="viewfinder-reticle">
+                <ui:Label text="⟴" class="radar-icon" />
+            </ui:VisualElement>
+            <ui:VisualElement class="status-pill" style="margin-top: 20px;">
+                <ui:Label text="●" style="color: #4aa3f0; margin-right: 5px;" />
+                <ui:Label text="SURFACE DETECTION ACTIVE" style="color: #4aa3f0; font-size: 10px; -unity-font-style: bold;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement style="background-color: rgba(26, 11, 46, 0.9); border-radius: 20px; padding: 25px;">
+            <ui:Label text="Communing with the Weave..." style="color: white; font-size: 24px; -unity-font-style: bold; -unity-text-align: middle-center;" />
+            <ui:VisualElement style="margin-top: 20px;">
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between;">
+                    <ui:Label text="CALIBRATION PROGRESS" style="color: #f4c025; font-size: 10px;" />
+                    <ui:Label name="ProgressText" text="45%" style="color: white; font-size: 10px;" />
+                </ui:VisualElement>
+                <ui:VisualElement class="calibration-bar-bg">
+                    <ui:VisualElement name="ProgressBar" class="calibration-bar-fill" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Button name="ConfirmBtn" text="CONFIRM SURFACE" style="height: 55px; background-color: rgba(244, 192, 37, 0.3); color: rgba(0,0,0,0.5); border-radius: 12px; margin-top: 25px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

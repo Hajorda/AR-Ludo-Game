@@ -1,0 +1,62 @@
+/* Dark Glass Panel */
+.pause-panel {
+    background-color: rgba(34, 30, 16, 0.85);
+    border-width: 1px;
+    border-color: rgba(244, 192, 37, 0.4);
+    border-radius: 24px;
+    padding: 20px;
+    width: 350px;
+    align-self: center;
+    border-top-width: 3px; /* Emphasize top runic border */
+}
+
+/* Pause Header Text */
+.system-paused-text {
+    color: #f4c025;
+    font-size: 14px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    -unity-text-align: middle-center;
+}
+
+/* Resume Button (Strong Gold) */
+.btn-resume {
+    background-color: #f4c025;
+    color: #221e10;
+    height: 60px;
+    border-radius: 12px;
+    font-size: 22px;
+    -unity-font-style: bold;
+    margin-top: 15px;
+    /* Simulate the Tailwind shadow-glow */
+    border-bottom-width: 4px;
+    border-bottom-color: #8f6b0a;
+}
+
+.btn-resume:hover {
+    background-color: #ffcf40;
+    scale: 1.02;
+}
+
+/* Secondary Button (Translucent) */
+.btn-pause-secondary {
+    background-color: rgba(42, 36, 21, 0.6);
+    color: white;
+    border-width: 1px;
+    border-color: rgba(244, 192, 37, 0.3);
+    height: 55px;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+/* Destructive Action (Exit) */
+.btn-exit {
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 20px;
+    border-width: 0;
+}
+
+.btn-exit:hover {
+    color: #ff6b6b;
+}

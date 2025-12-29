@@ -1,0 +1,53 @@
+/* Turn Banner Style */
+.turn-banner {
+    background-color: rgba(25, 16, 34, 0.7);
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-color: rgba(251, 191, 36, 0.4);
+    border-radius: 12px;
+    padding: 10px 40px;
+    align-items: center;
+}
+
+/* AP Gems (Action Points) */
+.ap-gem {
+    width: 16px;
+    height: 16px;
+    margin: 0 4px;
+    rotate: 45deg;
+    border-width: 1px;
+    border-color: rgba(251, 191, 36, 0.5);
+}
+
+.gem-active {
+    background-color: #fbbf24;
+    box-shadow: 0 0 10px #fbbf24;
+}
+
+.gem-inactive {
+    background-color: #1f2937;
+    opacity: 0.3;
+}
+
+/* Mana Bar Filling */
+.mana-bar-bg {
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.mana-fill {
+    background-color: #660fbd; /* Purple primary */
+    height: 100%;
+    width: 75%; /* Changed via C# */
+}
+
+/* Timer Pill */
+.timer-pill {
+    background-color: #660fbd;
+    padding: 2px 10px;
+    border-radius: 10px;
+    position: absolute;
+    top: -12px;
+}

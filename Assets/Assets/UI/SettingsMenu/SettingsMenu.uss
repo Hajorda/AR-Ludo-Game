@@ -1,0 +1,42 @@
+/* Tab Button Styling */
+.tab-button {
+    flex-grow: 1;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: white;
+    border-radius: 20px;
+    margin: 5px;
+    border-width: 0;
+    transition-duration: 0.2s;
+}
+
+.tab-active {
+    background-color: rgba(244, 192, 37, 0.2);
+    border-width: 1px;
+    border-color: #f4c025;
+    color: #f4c025;
+}
+
+/* Custom Slider Thumb (The gold circle) */
+.unity-base-slider__thumb {
+    background-color: #f4c025;
+    border-width: 2px;
+    border-color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+}
+
+.unity-base-slider__tracker {
+    background-color: rgba(255, 255, 255, 0.1);
+    height: 4px;
+}
+
+/* Calibration Button */
+.btn-calibrate {
+    background-color: #f4c025;
+    color: #1a0b2e;
+    -unity-font-style: bold;
+    border-radius: 10px;
+    height: 50px;
+    margin-top: 10px;
+}

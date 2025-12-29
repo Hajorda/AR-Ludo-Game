@@ -1,0 +1,42 @@
+/* Custom Scrollbar for Unity UI Toolkit */
+.unity-scroller__slider {
+    background-color: rgba(0, 0, 0, 0.1);
+    width: 4px;
+}
+
+.unity-scroller__thumb {
+    background-color: rgba(244, 192, 37, 0.4);
+    border-radius: 10px;
+}
+
+/* Ornate Divider Line */
+.ornate-divider {
+    height: 1px;
+    background-color: rgba(244, 192, 37, 0.5);
+    margin: 20px 40px;
+}
+
+/* Character/Team Roles */
+.role-text {
+    color: #f4c025;
+    font-size: 12px;
+    -unity-font-style: italic;
+    -unity-text-align: middle-center;
+}
+
+.name-text {
+    color: white;
+    font-size: 18px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-bottom: 15px;
+}
+
+/* Grid for Tech Guild */
+.tech-row {
+    flex-direction: row;
+    justify-content: space-between;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(244, 192, 37, 0.1);
+    padding: 8px 0;
+}

@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xsi:http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="PauseMenu.uss" />
+    
+    <ui:VisualElement style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.7); justify-content: center;">
+        
+        <ui:VisualElement class="pause-panel">
+            <ui:VisualElement style="align-items: center; margin-bottom: 20px;">
+                <ui:Label text="SYSTEM PAUSED" class="system-paused-text" />
+                <ui:Label text="Aethelgard's Gambit" style="color: white; font-size: 26px; -unity-font-style: bold; margin-top: 5px;" />
+            </ui:VisualElement>
+
+            <ui:Button name="ResumeBtn" text="RESUME" class="btn-resume" />
+            <ui:Button name="CodexBtn" text="CODEX" class="btn-pause-secondary" />
+            <ui:Button name="SettingsBtn" text="SETTINGS" class="btn-pause-secondary" />
+            
+            <ui:VisualElement style="height: 1px; background-color: rgba(255,255,255,0.1); margin-top: 20px;" />
+            
+            <ui:Button name="ExitBtn" text="EXIT REALM" class="btn-exit" />
+            
+            <ui:VisualElement style="flex-direction: row; justify-content: space-between; margin-top: 20px; opacity: 0.4;">
+                <ui:Label text="Session: 14:32" style="font-size: 10px; color: white;" />
+                <ui:Label text="v1.0.4" style="font-size: 10px; color: white;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

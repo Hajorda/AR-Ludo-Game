@@ -1,0 +1,18 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Assets/UI/MainMenu/MainMenu.uss?fileID=7433441132597879392&amp;guid=9e47cbd2f4f3e9f4a9f0d6960003c0af&amp;type=3#MainMenu" />
+    <ui:VisualElement class="root-container">
+        <ui:VisualElement style="flex-direction: row; justify-content: space-between;">
+            <ui:Label text="Lvl 42" class="glass-panel" style="color: white;" />
+            <ui:Label text="2,450 Gold" class="glass-panel" style="color: rgb(255, 215, 0);" />
+        </ui:VisualElement>
+        <ui:VisualElement style="align-items: center;">
+            <ui:Label text="Aethelgard&apos;s Gambit" class="game-title" />
+            <ui:Label text="RISE OF THE STARBORN" style="color: rgb(226, 213, 181); letter-spacing: 5px; font-size: 14px;" />
+        </ui:VisualElement>
+        <ui:VisualElement style="width: 100%;">
+            <ui:Button name="StartBtn" text="START ADVENTURE" class="btn-primary" />
+            <ui:Button name="ContinueBtn" text="CONTINUE JOURNEY" class="btn-secondary" />
+            <ui:Button name="SettingsBtn" text="SETTINGS" class="btn-secondary" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

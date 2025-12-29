@@ -1,0 +1,55 @@
+/* Glassmorphic Dialogue Box */
+.dialogue-card {
+    background-color: rgba(26, 16, 37, 0.85);
+    border-width: 2px;
+    border-color: rgba(244, 192, 37, 0.4);
+    border-radius: 20px;
+    padding: 15px;
+    margin: 10px;
+    flex-direction: row;
+    align-items: center;
+}
+
+/* Status Bars (Health/Spirit) */
+.status-bar-bg {
+    background-color: rgba(0, 0, 0, 0.6);
+    height: 8px;
+    width: 80px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.health-fill {
+    background-color: #dc2626;
+    height: 100%;
+}
+
+.spirit-fill {
+    background-color: #3b82f6;
+    height: 100%;
+}
+
+/* The 3D Dice Button (FAB) */
+.dice-button {
+    width: 90px;
+    height: 90px;
+    background-color: #f4c025;
+    border-radius: 18px;
+    border-bottom-width: 6px;
+    border-bottom-color: #8f6b0a;
+    align-items: center;
+    justify-content: center;
+    transition-duration: 0.1s;
+}
+
+.dice-button:active {
+    border-bottom-width: 0px;
+    translate: 0 4px;
+}
+
+/* Text Glows */
+.text-gold {
+    color: #f4c025;
+    -unity-font-style: bold;
+    text-shadow: 0 0 10px rgba(244, 192, 37, 0.5);
+}

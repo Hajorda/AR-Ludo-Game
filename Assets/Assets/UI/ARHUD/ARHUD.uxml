@@ -1,0 +1,32 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/ARHUD.uss?fileID=7433441132597879392&amp;guid=850b3adec472aa944a6b33ab38719c0f&amp;type=3#ARHUD" />
+    <Style src="project://database/Assets/Assets/UI/ARHUD/ARHUD.uss?fileID=7433441132597879392&amp;guid=77cb515c26b4737449924dc2374f7161&amp;type=3#ARHUD" />
+    <ui:VisualElement style="flex-grow: 1; background-color: rgba(0, 0, 0, 0);">
+        <ui:VisualElement style="flex-direction: row; justify-content: space-between; padding: 20px;">
+            <ui:Button name="MenuBtn" text="≡" style="width: 50px; height: 50px; border-radius: 25px; background-color: rgba(26, 16, 37, 0.6); color: rgb(244, 192, 37); font-size: 30px;" />
+            <ui:VisualElement style="flex-direction: row;">
+                <ui:VisualElement style="margin-right: 10px; align-items: flex-end;">
+                    <ui:Label text="100 HP" style="color: white; font-size: 10px;" />
+                    <ui:VisualElement class="status-bar-bg">
+                        <ui:VisualElement class="health-fill" style="width: 100%;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="dialogue-card">
+            <ui:VisualElement name="CatAvatar" style="width: 60px; height: 60px; border-radius: 30px; border-color: rgb(244, 192, 37); border-width: 2px; background-image: url(&apos;project://database/Assets/Textures/CatIcon.png&apos;);" />
+            <ui:VisualElement style="margin-left: 15px; flex-shrink: 1;">
+                <ui:Label text="Cat-God Aethelgard" class="text-gold" />
+                <ui:Label text="&quot;Mortals... roll the bones of fate.&quot;" style="color: white; white-space: normal; font-size: 13px; -unity-font-style: italic;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement style="position: absolute; bottom: 40px; width: 100%; align-items: center;">
+            <ui:VisualElement style="width: 90%; height: 70px; background-color: rgba(26, 16, 37, 0.9); border-radius: 20px; flex-direction: row; justify-content: space-around; align-items: center;">
+                <ui:Button text="BAG" style="background-color: rgba(0, 0, 0, 0); color: rgb(244, 192, 37); border-width: 0;" />
+                <ui:VisualElement style="width: 80px;" />
+                <ui:Button text="MAP" style="background-color: rgba(0, 0, 0, 0); color: rgb(244, 192, 37); border-width: 0;" />
+            </ui:VisualElement>
+            <ui:Button name="RollBtn" text="ROLL" class="dice-button" style="position: absolute; top: -30px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
