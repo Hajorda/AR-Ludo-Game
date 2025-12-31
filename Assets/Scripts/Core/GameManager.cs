@@ -1,47 +1,50 @@
 using UnityEngine;
 
 /// <summary>
-/// Central game controller.
-/// Responsible for initializing the game
+/// Central game coordinator.
+/// Connects Dice, Board and Pawn together.
 /// </summary>
-/// 
-
 public class GameManager : MonoBehaviour
 {
     [Header("Core References")]
-    [Tooltip("Dice used in the game")]
-    public Dice dice;
+    [SerializeField] private Dice dice;
+    [SerializeField] private BoardManager boardManager;
+    [SerializeField] private PawnController pawn;
 
-    [Tooltip("Pawn controlled by the current player")]
-    public PawnController pawn;
-
-    [Header("Game State")]
-    public bool gameStarted = false;
+    private bool gameStarted = false;
 
     private void Start()
     {
-        StartGame();
+        InitializeGame();
     }
 
-    /// Initializes the game state.
-    public void StartGame()
+    /// Initializes game state and assigns board path to pawn.
+    private void InitializeGame()
     {
+        if (dice == null || boardManager == null || pawn == null)
+        {
+            Debug.LogError("GameManager references are missing");
+            return;
+        }
+
+        Transform[] path = boardManager.GetPath();
+        if (path == null)
+            return;
+
+        pawn.SetPath(path);
         gameStarted = true;
-        Debug.Log("Game started");
+
+        Debug.Log("Game initialized successfully");
     }
 
-    /// Called when the player wants to roll the dice.
+    /// <summary>
+    /// Called by UI when player rolls the dice.
+    /// </summary>
     public void OnRollDiceRequested()
     {
         if (!gameStarted)
         {
-            Debug.LogWarning("Game has not started yet");
-            return;
-        }
-
-        if (dice == null || pawn == null)
-        {
-            Debug.LogError("GameManager references are missing");
+            Debug.LogWarning("Game not started yet");
             return;
         }
 
