@@ -11,27 +11,27 @@ public class Tile : MonoBehaviour
 
     [Header("Tile Rules")]
     [SerializeField] private bool isSafeZone = false;
+    [SerializeField] private bool isStartTile = false;
 
     private PawnController currentPawn;
 
     public int TileIndex => tileIndex;
     public bool IsSafeZone => isSafeZone;
+    public bool IsStartTile => isStartTile;
 
-    /// Called when a pawn lands on this tile.
     public void Enter(PawnController pawn)
     {
         if (currentPawn != null && currentPawn != pawn)
         {
             if (!isSafeZone)
             {
-                currentPawn.ReturnToStart();
+                currentPawn.ReturnToBase();
             }
         }
 
         currentPawn = pawn;
     }
 
-    /// Called when a pawn leaves this tile.
     public void Exit(PawnController pawn)
     {
         if (currentPawn == pawn)

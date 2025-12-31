@@ -9,21 +9,36 @@ public class PawnController : MonoBehaviour
     private int currentPathIndex = 0;
 
     private Tile currentTile;
+    private bool isInBase = true;
 
-    /// Assigns board path to pawn.
     public void SetPath(Transform[] boardPath)
     {
         path = boardPath;
         currentPathIndex = 0;
-
-        UpdateTile();
+        isInBase = true;
     }
 
-    /// Moves pawn forward by given steps.
     public void Move(int steps)
     {
         if (path == null || path.Length == 0)
             return;
+
+        // 6 gelmeden çıkamaz
+        if (isInBase)
+        {
+            if (steps != 6)
+            {
+                Debug.Log("Pawn is in base. Need 6 to enter board.");
+                return;
+            }
+
+            // 6 geldi -> board'a çık
+            isInBase = false;
+            currentPathIndex = 0;
+            transform.position = path[0].position;
+            UpdateTile();
+            return;
+        }
 
         LeaveCurrentTile();
 
@@ -31,7 +46,6 @@ public class PawnController : MonoBehaviour
         currentPathIndex = Mathf.Min(currentPathIndex, path.Length - 1);
 
         transform.position = path[currentPathIndex].position;
-
         UpdateTile();
     }
 
@@ -54,14 +68,11 @@ public class PawnController : MonoBehaviour
         }
     }
 
-    /// Sends pawn back to starting tile.
-    public void ReturnToStart()
+    public void ReturnToBase()
     {
         LeaveCurrentTile();
-
+        isInBase = true;
         currentPathIndex = 0;
-        transform.position = path[0].position;
-
-        UpdateTile();
+        Debug.Log("Pawn returned to base");
     }
 }
