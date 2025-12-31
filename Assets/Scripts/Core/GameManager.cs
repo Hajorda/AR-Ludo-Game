@@ -10,6 +10,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Dice dice;
     [SerializeField] private BoardManager boardManager;
     [SerializeField] private PawnController pawn;
+    [SerializeField] private TurnManager turnManager;
 
     private bool gameStarted = false;
 
@@ -33,6 +34,7 @@ public class GameManager : MonoBehaviour
 
         pawn.SetPath(path);
         gameStarted = true;
+        turnManager.StartTurn();
 
         Debug.Log("Game initialized successfully");
     }
@@ -43,12 +45,14 @@ public class GameManager : MonoBehaviour
     public void OnRollDiceRequested()
     {
         if (!gameStarted)
-        {
-            Debug.LogWarning("Game not started yet");
             return;
-        }
+
+        if (!turnManager.CanRollDice())
+            return;
 
         int rollValue = dice.Roll();
         pawn.Move(rollValue);
+
+        turnManager.ProcessRollResult(rollValue);
     }
 }
