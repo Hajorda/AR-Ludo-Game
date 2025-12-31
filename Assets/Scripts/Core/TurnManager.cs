@@ -1,49 +1,56 @@
 using UnityEngine;
 
 /// <summary>
-/// Manages turn logic and dice roll rules.
-/// Responsible for deciding whether the player
-/// can roll again or the turn should end.
+/// Manages turn flow and dice roll permissions.
+/// Handles rules such as rolling again on six.
 /// </summary>
 public class TurnManager : MonoBehaviour
 {
-    [Header("Turn Rules")]
-    [Tooltip("Allow another dice roll when a 6 is rolled")]
-    [SerializeField] private bool allowExtraRollOnSix = true;
+    private bool canRollDice = false;
+    private bool extraTurnGranted = false;
 
-    private bool isTurnActive = true;
-
-    /// Checks whether the player is allowed to roll the dice.
-    public bool CanRollDice()
+    /// Starts a new turn.
+    public void StartTurn()
     {
-        return isTurnActive;
+        canRollDice = true;
+        extraTurnGranted = false;
+
+        Debug.Log("Turn started");
     }
 
-    /// Processes the result of a dice roll
-    /// and updates turn state accordingly.
-    public void ProcessRollResult(int diceValue)
+    /// Checks whether the player can roll the dice.
+    public bool CanRollDice()
     {
-        if (!allowExtraRollOnSix || diceValue != 6)
+        return canRollDice;
+    }
+
+    /// Processes dice roll result and applies turn rules.
+    public void ProcessRollResult(int rollValue)
+    {
+        if (!canRollDice)
+            return;
+
+        canRollDice = false;
+
+        if (rollValue == 6)
         {
-            EndTurn();
+            extraTurnGranted = true;
+            canRollDice = true;
+
+            Debug.Log("Rolled a 6! Extra turn granted.");
         }
         else
         {
-            Debug.Log("Rolled a 6 — extra roll granted");
+            EndTurn();
         }
     }
 
     /// Ends the current turn.
     private void EndTurn()
     {
-        isTurnActive = false;
-        Debug.Log("Turn ended");
-    }
+        extraTurnGranted = false;
+        canRollDice = false;
 
-    /// Starts a new turn.
-    public void StartTurn()
-    {
-        isTurnActive = true;
-        Debug.Log("New turn started");
+        Debug.Log("Turn ended");
     }
 }
