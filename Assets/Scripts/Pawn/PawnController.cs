@@ -1,88 +1,67 @@
 using UnityEngine;
-using System.Collections;
 
 /// <summary>
-/// Controls pawn movement along a predefined board path.
-/// The pawn does not know how the board is built,
-/// only how to move along the given path.
+/// Controls pawn movement and tile interaction.
 /// </summary>
-
 public class PawnController : MonoBehaviour
 {
-    [Header("Movement Settings")]
-    [Tooltip("Movement speed between tiles")]
-    [SerializeField] private float moveSpeed = 4f;
-
-    [Tooltip("Delay between each tile movement")]
-    [SerializeField] private float stepDelay = 0.1f;
-
-    [Header("Runtime State")]
-    [SerializeField] private int currentPathIndex = 0;
-
     private Transform[] path;
+    private int currentPathIndex = 0;
 
-    /// Assigns the board path to this pawn.
-    /// Must be called before Move().
+    private Tile currentTile;
+
+    /// Assigns board path to pawn.
     public void SetPath(Transform[] boardPath)
     {
-        if (boardPath == null || boardPath.Length == 0)
-        {
-            Debug.LogError("PawnController received an invalid board path");
-            return;
-        }
-
         path = boardPath;
-        currentPathIndex = Mathf.Clamp(currentPathIndex, 0, path.Length - 1);
+        currentPathIndex = 0;
 
-        // Snap pawn to starting tile
-        transform.position = path[currentPathIndex].position;
+        UpdateTile();
     }
 
-    /// Moves the pawn forward by the given number of steps.
+    /// Moves pawn forward by given steps.
     public void Move(int steps)
     {
-        if (path == null)
-        {
-            Debug.LogError("PawnController has no path assigned");
-            return;
-        }
-
-        if (steps <= 0)
+        if (path == null || path.Length == 0)
             return;
 
-        StartCoroutine(MoveRoutine(steps));
+        LeaveCurrentTile();
+
+        currentPathIndex += steps;
+        currentPathIndex = Mathf.Min(currentPathIndex, path.Length - 1);
+
+        transform.position = path[currentPathIndex].position;
+
+        UpdateTile();
     }
 
-    private IEnumerator MoveRoutine(int steps)
+    private void UpdateTile()
     {
-        for (int i = 0; i < steps; i++)
+        Tile tile = path[currentPathIndex].GetComponent<Tile>();
+        if (tile == null)
+            return;
+
+        currentTile = tile;
+        currentTile.Enter(this);
+    }
+
+    private void LeaveCurrentTile()
+    {
+        if (currentTile != null)
         {
-            int nextIndex = currentPathIndex + 1;
-
-            if (nextIndex >= path.Length)
-            {
-                Debug.Log("Pawn reached end of path");
-                yield break;
-            }
-
-            yield return MoveToTile(path[nextIndex]);
-            currentPathIndex = nextIndex;
-
-            yield return new WaitForSeconds(stepDelay);
+            currentTile.Exit(this);
+            currentTile = null;
         }
     }
 
-    private IEnumerator MoveToTile(Transform targetTile)
+    /// Sends pawn back to starting tile.
+    public void ReturnToStart()
     {
-        while (Vector3.Distance(transform.position, targetTile.position) > 0.01f)
-        {
-            transform.position = Vector3.MoveTowards(
-                transform.position,
-                targetTile.position,
-                moveSpeed * Time.deltaTime
-            );
+        LeaveCurrentTile();
 
-            yield return null;
-        }
+        currentPathIndex = 0;
+        transform.position = path[0].position;
+
+        UpdateTile();
     }
 }
